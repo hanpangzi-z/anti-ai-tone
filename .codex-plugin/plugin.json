@@ -1,0 +1,35 @@
+{
+  "name": "anti-ai-tone",
+  "version": "0.1.0",
+  "description": "消除选题策划、大纲撰写、口播稿与视频文案中的人机感。",
+  "author": {
+    "name": "hanpangzi-z",
+    "url": "https://github.com/hanpangzi-z"
+  },
+  "homepage": "https://github.com/hanpangzi-z/anti-ai-tone",
+  "repository": "https://github.com/hanpangzi-z/anti-ai-tone",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "chinese",
+    "skills",
+    "agent",
+    "copywriting"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Anti-AI Tone",
+    "shortDescription": "去掉选题、大纲和口播里的人机感",
+    "longDescription": "在写选题、标题、大纲和口播时，去掉人机感和流水账腔，让内容有能照着做的步骤，读起来像真人在说话。",
+    "developerName": "hanpangzi-z",
+    "category": "Productivity",
+    "capabilities": [
+      "Write"
+    ],
+    "websiteURL": "https://github.com/hanpangzi-z/anti-ai-tone",
+    "defaultPrompt": [
+      "用 $anti-ai-tone 把这篇口播改成人话，先对照例子再写，不像人话就整句重写。"
+    ],
+    "brandColor": "#1F3A2E"
+  }
+}
